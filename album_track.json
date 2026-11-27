@@ -1,5 +1,5 @@
 {
-    "version": "2026.1105",
+    "version": "2026.1127",
     "100 gecs": {
         "ringtone (Remix) [feat. Charli XCX, Rico Nasty, Kero Kero Bonito]": "ringtone (Remix) [feat. Charli xcx, Rico Nasty, Kero Kero Bonito]"
     },
@@ -131,6 +131,9 @@
         "Waking The Fallen": "Waking the Fallen",
         "Waking The Fallen: Resurrected": "Waking the Fallen: Resurrected",
         "Welcome To The Family": "Welcome to the Family"
+    },
+    "a wake in providence": {
+        "I WRITE TO YOU, MY DARLING DECAY": "I Write To You, My Darling Decay"
     },
     "ayase": {
         "Last Resort": "last resort"
@@ -703,13 +706,17 @@
     },
     "jane remover": {
         "Beauty sleep": "Beauty Sleep",
+        "Camp Frailty Doomsday Incident (Full Recording)": "Camp Frailty doomsday incident (Full recording)",
         "can you tell? (Live Version)": "can you tell? (live version)",
         "champ (Demo)": "champ (demo)",
+        "death of pride": "Death of pride",
+        "do it again": "Do it again",
         "Even More Pretending": "even more pretending",
-        "INDIE ROCK": "Indie rock",
+        "gummy": "Gummy",
         "How To Teleport": "How to Teleport",
-        "it's a vicious cycle": "It's A Vicious Cycle",
-        "let's go home (Demo)": "let's go home (demo)"
+        "INDIE ROCK": "Indie rock",
+        "let's go home (Demo)": "let's go home (demo)",
+        "shut your mouth": "Shut your mouth"
     },
     "jay-z": {
         "Dirt off Your Shoulder": "Dirt Off Your Shoulder"
@@ -1667,7 +1674,8 @@
     },
     "the beach boys": {
         "little saint nick (alternate take)": "Little Saint Nick (Alternate Take)",
-        "our prayer / gee": "Our Prayer / Gee"
+        "our prayer / gee": "Our Prayer / Gee",
+        "surf's up (stereo)": "Surf's Up (Stereo)"
     },
     "the dodos": {
         "Paint The Rust": "Paint the Rust",
